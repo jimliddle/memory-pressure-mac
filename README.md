@@ -2,7 +2,10 @@
 
 A small menu bar app for Apple Silicon Macs that shows how hard your Mac is working to find memory, and which programs are using it.
 
-I wrote it because I run large local models alongside a browser and a few audio servers, and I kept opening Activity Monitor to check whether the machine was about to start swapping. This puts the answer in the menu bar.
+I wrote it because I run large local models alongside a browser and a few audio servers, and I kept opening Activity Monitor to check whether the machine was about to start swapping.
+
+<img width="160" height="338" alt="image" src="https://github.com/user-attachments/assets/bc9d915d-d3a0-42f4-be6b-b43eb774b58c" />
+
 
 ## What it shows
 
